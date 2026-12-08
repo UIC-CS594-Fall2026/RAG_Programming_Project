@@ -6,7 +6,7 @@
 
 **Course website:** https://asudeh.github.io/teaching/archive/cs594fall26
 
-**Demo video:** 
+**Demo video:** https://drive.google.com/drive/folders/1V1MDzCF_R0ySfbuQgkobMYyJHa0ZFjuQ?usp=sharing
 
 ---
 
