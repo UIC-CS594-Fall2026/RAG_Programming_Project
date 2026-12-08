@@ -10,9 +10,10 @@
 
 ---
 
-## 1. Team members
+## 1. Team members 
 
-Sarah Zahir Syeda (sole member): responsible for all parts of the project.
+This was an individual project.
+Sarah Zahir Syeda: responsible for all parts of the project.
 
 ---
 
