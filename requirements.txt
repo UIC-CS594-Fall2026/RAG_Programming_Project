@@ -1,0 +1,14 @@
+torch>=2.2
+transformers>=4.40
+datasets>=2.19
+Pillow>=10.0
+numpy>=1.26
+qdrant-client>=1.10  # grouped search (query_points_groups)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+streamlit>=1.67  # segmented control, pills, badges and sidebar theme
+requests>=2.31
+python-dotenv>=1.0
+google-genai>=0.4.0
+tqdm>=4.66

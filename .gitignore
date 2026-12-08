@@ -218,3 +218,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PathRAG: local data, evaluation outputs and OS files
+qdrant_storage/
+evaluation_results/
+.DS_Store
